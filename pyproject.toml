@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "langchain-breachspider"
+version = "0.1.0"
+description = "LangChain tools for BreachSpider: find the CVEs that affect ICS/OT and IT devices at their exact firmware version, with vendor fixes."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "CITED Relevance LLC", email = "joshua@citedrelevance.com" }]
+keywords = ["langchain", "breachspider", "cve", "vulnerability", "ics", "ot", "scada", "firmware", "agents"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Intended Audience :: Developers",
+]
+dependencies = [
+    "breachspider>=0.5.2,<1",
+    "langchain-core>=0.3,<2",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://breachspider.com/developers"
+Documentation = "https://breachspider.com/docs/api/overview/"
+Repository = "https://github.com/Citedrelevance/langchain-breachspider"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/langchain_breachspider"]
+
+[tool.pytest.ini_options]
+markers = ["live: calls the production API in demo mode (no key)"]
