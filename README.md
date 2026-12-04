@@ -47,6 +47,11 @@ Series C 11.002, Schneider EGX150/Link150 5.0.24, ABB AC500 CPU Firmware 3.8.0).
 
 Use a neutral `asset_id` (for example `PLC-01`). Never send host names, IP or MAC addresses or serial numbers.
 
+## Free trial and plans
+
+[Start a free 14-day trial](https://breachspider.com/developers/start?from=github-langchain): 750 device checks, no card needed.
+Monthly plans cover every integration: [see plans and pricing](https://breachspider.com/developers/pricing).
+
 ## Links
 
 API docs: https://breachspider.com/docs/api/overview/ · OpenAPI: https://breachspider.com/openapi.json ·
