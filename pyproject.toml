@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
-authors = [{ name = "CITED Relevance LLC", email = "joshua@citedrelevance.com" }]
+authors = [{ name = "CITED Relevance LLC", email = "support@breachspider.com" }]
 keywords = ["langchain", "breachspider", "cve", "vulnerability", "ics", "ot", "scada", "firmware", "agents"]
 classifiers = [
     "Programming Language :: Python :: 3",
